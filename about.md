@@ -1,13 +1,12 @@
-# DIAPANTHERA
+# DIATIGERA
 
-This text appears in the overlay opened by the `ABOUT` label. Click `X` to close and return to the 3D view.
+Diatigera is a warrior of Mother Nature. Her name blends Dianthus caryophyllus, the carnation flower, with the tiger, and it is spoken with a growl, the way a tiger would say it. You notice her before you see her. First comes the scent of carnations, then the feeling that somebody is there, and for a long while you see nothing at all. She only introduces herself in emergencies, when nature is in real danger.
 
-Placeholder text for layout testing: Chimera research unfolds across fragmented memories, synthetic anatomies, and speculative rituals that merge archival traces with generated futures. This project explores hybrid embodiment through digital sculpture, moving between mythological residue and machine perception. Each form behaves like a temporary host: unstable, layered, and responsive to context. The narrative remains intentionally open, inviting interpretation through ambiguity and transformation.
+She first appeared within the last twenty years, as the climate crisis grew stronger. She is young, like Gen Z, and was born from the hopelessness of a generation that inherits a damaged world, and from its strength to change something anyway. Her body does not fit together, and that is the point. The white tiger stands for the cruelty of humans who morph and breed living things for their own entertainment, and for the arrogance of shaping nature to our desires. The carnation parts show the beauty of nature. They also reflect how carnations have been cultivated for over 2,000 years, so much that their natural range is uncertain. In many cultures carnations stand for affection, distinction and maternal love, which ties her to Mother Nature. Her right leg is human: a leg in pants and Nike Shox. It shows where she comes from and how she was created, out of the spirit of a young generation.
+
+Diatigera can bloom with her carnation parts, and how they open shows the state of nature and the seriousness of the climate crisis. She smells well, is fast and hears like a tiger, but her eyesight is poor, a result of white tiger breeding. She never speaks. She communicates telepathically and gives you the feeling you are meant to feel. Her gift is to make people fall for her beauty while also feeling respect and fear in front of a tiger's aura. She tries to be relatable and understanding, and she gently manipulates people into protecting nature, so that a future exists.
+
+She is wise for her age, calm, fierce and protective, with a playful side that makes her easy to relate to. But she is still a tiger, and people who show no respect for nature meet her dangerous side. This only works on those who have a soul and a conscience. Spring brings her joy, when everything blooms and is born. She enjoys bright, warm light and flowery scents, but she has limits: when the sun gets too hot and the air turns toxic, she becomes irritated. She wishes for less cruelty, and she hopes. Diatigera is more than a creature. She is a spirit and an energy that haunts you.
 
 
 
-PS: You can use Markdown formatting, for example:
-
-- Bullet lists
-- **Bold text**
-- *Italic text*
